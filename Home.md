@@ -29,6 +29,7 @@ It asks:
 1. Carry out algorithms using divide and conquer to calculate the inverse and inverse of the square root, using the
 following sequences:
 * inverse of:
+
 ![IMG](https://i.ibb.co/tY6QFmD/Screenshot-2020-12-17-trabajo2021-pdf.png)
 
 
