@@ -17,6 +17,8 @@ The method is based on the individual work of Carl Friedrich Gauss (1777–1855)
 
 The version presented below is also known as the Gauss–Euler, Brent–Salamin (or Salamin–Brent) algorithm;[1] it was independently discovered in 1975 by Richard Brent and Eugene Salamin. It was used to compute the first 206,158,430,000 decimal digits of π on September 18 to 20, 1999, and the results were checked with Borwein's algorithm. 
 
+***
+
 ## What we have to do:
 
 It is about making a program to calculate π by the Gauss-Legendre algorithm: Algorithm
@@ -44,6 +46,9 @@ Known assumption the Karatsuba time, which will be the algorithm used in the pro
 4. Translate the previous algorithms to C, including the functions to perform addition, subtraction, products (using
 Karatsuba), etc., so that the main program allows us to calculate N exact decimals of π, being N passed by
 keyboard.
+
+
+***
 
 ## Time
 
