@@ -9,3 +9,4 @@ Run in Linux.
 
 ## What is Gauss-Legendre?
 
+The Gauss–Legendre algorithm is an algorithm to compute the digits of π. It is notable for being rapidly convergent, with only 25 iterations producing 45 million correct digits of π. However, the drawback is that it is computer memory-intensive and therefore sometimes Machin-like formulas are used instead. 
