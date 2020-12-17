@@ -3,9 +3,9 @@
 
 Run in Linux.
 
-`_gcc -o "name" "name.c"_`
+`gcc -o "name" "name.c"`
 
-`_./"name" N B_`
+`./"name" N B`
 
 ## What is Gauss-Legendre?
 
