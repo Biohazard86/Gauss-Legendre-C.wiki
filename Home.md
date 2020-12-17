@@ -2,8 +2,10 @@
 ## How to use it
 
 Run in Linux.
-gcc -o "name" "name.c"
-./"name" N B
+
+`_gcc -o "name" "name.c"_`
+
+`_./"name" N B_`
 
 ## What is Gauss-Legendre?
 
