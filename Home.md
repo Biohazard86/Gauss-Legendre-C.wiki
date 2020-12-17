@@ -45,4 +45,5 @@ Known assumption the Karatsuba time, which will be the algorithm used in the pro
 Karatsuba), etc., so that the main program allows us to calculate N exact decimals of π, being N passed by
 keyboard.
 
+## Time
 
