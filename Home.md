@@ -28,8 +28,9 @@ in which the least significant figure is the first, and the last is the integer.
 It asks:
 1. Carry out algorithms using divide and conquer to calculate the inverse and inverse of the square root, using the
 following sequences:
-* inverse of 
-* inverse of 
+* inverse of:
+![IMG](https://i.ibb.co/tY6QFmD/Screenshot-2020-12-17-trabajo2021-pdf.png)
+
 
 2. How that these two sequences converge quadratically, that is, if in the
 first 1 - ax n = ε n then 1 - ax n + 1 = ε 2 1 - ax 2n, and for the second if 1 - ax 2 n = ε n so n + 1 ≤ ε 2 n yes | ε n | ≤ 1, and that, consequently, each iteration we do we
